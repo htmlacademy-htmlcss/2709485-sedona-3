@@ -92,6 +92,7 @@ body {
 
 .page-header-logo-link {
   margin-right: 28px;
+  align-self: flex-start;
 }
 
 .page-header-logo-link:hover,
@@ -312,7 +313,7 @@ body {
 .hero-subtext {
   width: 700px;
   margin: 0 auto;
-  margin-bottom: 80px;
+  margin-bottom: 90px;
 }
 
 .subtext {
@@ -322,7 +323,7 @@ body {
 }
 
 .sedona-advantages {
-  padding-top: 80px;
+  padding-top: 69px;
 }
 
 .sedona-advantages-list {
@@ -333,7 +334,7 @@ body {
   list-style-type: none;
 }
 
-.sedona-advantages-item:not(:first-child, :last-child) {
+.sedona-advantages-item:not(.sedona-advantages-with-image) {
   flex-basis: 400px;
   flex-grow: 1;
   padding: 113px 84px 112px;
@@ -950,8 +951,9 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
+  flex-shrink: 0;
   gap: 8px;
-  min-width: 160px;
+  max-width: 160px;
   margin: 0;
   padding: 0;
   list-style-type: none;
@@ -1496,7 +1498,7 @@ body {
   display: none;
   width: 256px;
   margin-top: 15px;
-  padding: 16px 20px;
+  padding: 20px 20px 23px 22px;
   font-size: 16px;
   line-height: 20px;
   font-weight: 400;
